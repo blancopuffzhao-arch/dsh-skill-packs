@@ -1,0 +1,5 @@
+# dsh-plugin-superpowers bundle patch.
+# Installed through Plugin Manager (plugin_manager install_bundle) from a local directory.
+- insert:
+    - id: superpowers-skill
+      name: dsh-plugin-superpowers

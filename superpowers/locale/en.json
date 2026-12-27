@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Superpowers Skills",
+    "description": "A curated development-methodology skill set for DeepSeek Harness: brainstorming, writing-plans, executing-plans, test-driven-development, requesting-code-review, verification-before-completion, and finishing-a-development-branch. Ported from obra/superpowers (MIT).",
+    "detail": "docs/DETAIL.md"
+  }
+}

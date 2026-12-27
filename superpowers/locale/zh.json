@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Superpowers 开发方法论技能集",
+    "description": "面向 DeepSeek Harness 的精选开发方法论技能集：需求澄清（brainstorming）、编写实现计划、执行实现计划、测试驱动开发（TDD）、请求代码评审、完成前验证、收尾开发分支七个技能，各附中文主文档（英文术语与代码块原样保留）。移植自 obra/superpowers（MIT 协议）。",
+    "detail": "docs/DETAIL.md"
+  }
+}
