@@ -1,5 +1,7 @@
 # DSH Skill Packs 🧰
 
+![GitHub stars](https://img.shields.io/github/stars/blancopuffzhao-arch/dsh-skill-packs?style=social)
+
 把生态里最受欢迎的 agent skills 移植成 **DeepSeek Harness (DSH)** 插件（Cordis bundles）。
 
 Popular open-source agent skills, ported as installable [DeepSeek Harness](https://www.npmjs.com/package/@deepseek-ai/dsh) (DSH) plugins.
