@@ -1,0 +1,5 @@
+# dsh-plugin-ui-ux-pro-max bundle patch.
+# Installed through Plugin Manager (plugin_manager install_bundle) from a local directory.
+- insert:
+    - id: ui-ux-pro-max-skill
+      name: dsh-plugin-ui-ux-pro-max

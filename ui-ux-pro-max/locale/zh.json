@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "UI/UX Pro Max（UI/UX 设计智能技能）",
+    "description": "UI/UX 设计智能技能：本地可检索数据——80 种风格、194 套产品配色、74 组字体搭配、141 条 UX 准则、105 个图标、20 个 GSAP 预设、25 种图表、23 个技术栈。设计系统生成、领域搜索、技术栈指引与预览由随包零依赖 Python 脚本完成。在设计、构建、评审或修复界面时使用。移植自 nextlevelbuilder/ui-ux-pro-max-skill（MIT 协议）。",
+    "detail": "docs/DETAIL.md"
+  }
+}
