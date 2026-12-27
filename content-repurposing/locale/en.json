@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Content repurposing",
-    "description": "A free skill that turns one long-form text into five platform-native posts — LinkedIn, X thread, 小红书, 微博, and a newsletter email — through a decompose-then-rewrite workflow with a de-AI polish checklist. Single-article use is free in the chat; the paid web version covers the batch quota ($19/mo, 50 posts a month).",
+    "description": "A free skill that turns one long-form text into seven platform-native posts — LinkedIn, X thread, 小红书, 微博, newsletter, Telegram, and a WeChat Official Account post — through a decompose-then-rewrite workflow with a de-AI polish checklist. Single-article use is free in the chat; the paid web version covers the batch quota ($19/mo, 50 posts a month).",
     "detail": "docs/DETAIL.md"
   }
 }
