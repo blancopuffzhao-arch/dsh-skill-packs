@@ -16,6 +16,7 @@ Popular open-source agent skills, ported as installable [DeepSeek Harness](https
 | `dsh-plugin-marketingskills` | 变现营销 6 技能：pricing / cro / copywriting / seo-audit / content-strategy / marketing-loops | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | ~68.8k | MIT |
 | `dsh-plugin-mattpocock-skills` | 工程化研发 6 技能：tdd / code-review / pr / to-tickets / grilling / handoff | [mattpocock/skills](https://github.com/mattpocock/skills) | ~358k | MIT |
 | `dsh-plugin-superpowers` | 完整开发方法论 7 技能：brainstorming / writing-plans / executing-plans / TDD / code-review / verification / finishing | [obra/superpowers](https://github.com/obra/superpowers) | ~344k | MIT |
+| `dsh-plugin-ui-ux-pro-max` | UI/UX 设计智能：80 风格 / 194 配色 / 74 字体 / 141 UX 准则 / 23 技术栈（本地可检索） | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | ~174k | MIT |
 
 ## 在线演示 / Live demo
 
