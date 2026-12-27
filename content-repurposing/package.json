@@ -1,0 +1,43 @@
+{
+  "name": "dsh-plugin-content-repurposing",
+  "version": "0.1.0",
+  "description": "Free content repurposing skill for DeepSeek Harness: turns one long-form text into five platform-native posts (LinkedIn, X thread, 小红书, 微博, newsletter) via a decompose-then-rewrite workflow with a de-AI polish checklist. Single-article use is free; the paid web version covers batch quotas.",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "skills"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.3"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "UNLICENSED",
+  "keywords": [
+    "dsh-plugin",
+    "dsh-skill",
+    "deepseek-harness",
+    "content-repurposing",
+    "linkedin",
+    "x",
+    "xiaohongshu",
+    "weibo",
+    "newsletter"
+  ],
+  "author": "CY Products"
+}

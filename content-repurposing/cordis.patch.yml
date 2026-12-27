@@ -1,0 +1,5 @@
+# dsh-plugin-content-repurposing bundle patch.
+# Installed through Plugin Manager (plugin_manager install_bundle) from a local directory.
+- insert:
+    - id: content-repurposing-skill
+      name: dsh-plugin-content-repurposing

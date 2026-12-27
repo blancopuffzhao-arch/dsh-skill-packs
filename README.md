@@ -11,6 +11,7 @@ Popular open-source agent skills, ported as installable [DeepSeek Harness](https
 | `dsh-plugin-planning-with-files` | 文件式持久化规划：task_plan / progress / findings，长任务断点续跑 | [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | ~28.8k | MIT |
 | `dsh-plugin-humanizer` | 去掉 AI 腔改写：不改变原意，读起来像本人写的 | [blader/humanizer](https://github.com/blader/humanizer) | ~84.9k | MIT |
 | `dsh-plugin-hallmark` | 反 AI-slop 设计：让产出"设计过的"而非"AI 生成的" | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | ~73.1k | MIT |
+| `dsh-plugin-content-repurposing` | 长文 → 5 平台贴文改写（LinkedIn/X/小红书/微博/newsletter）+ 去 AI 腔自查 | 原创（与开源 web 版 [repurpose-tool](https://github.com/blancopuffzhao-arch/repurpose-tool) 联动，批量走 web 版） | — | MIT |
 
 ## 安装 / Install
 
