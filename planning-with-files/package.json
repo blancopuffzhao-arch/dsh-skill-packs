@@ -1,0 +1,43 @@
+{
+  "name": "dsh-plugin-planning-with-files",
+  "version": "0.1.0",
+  "description": "File-based planning skill for DeepSeek Harness: task_plan.md, findings.md, and progress.md on disk for planning, resume, verification, and handoffs. Ported from OthmanAdi/planning-with-files (MIT).",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "skills",
+    "LICENSE",
+    "UPSTREAM.md"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.3"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT",
+  "keywords": [
+    "dsh-plugin",
+    "dsh-skill",
+    "deepseek-harness",
+    "planning",
+    "task-planning",
+    "agent-skills",
+    "planning-with-files"
+  ],
+  "author": "Ahmad Adi (upstream skill author); DSH port maintained in this workspace"
+}

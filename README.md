@@ -1,0 +1,36 @@
+# DSH Skill Packs 🧰
+
+把生态里最受欢迎的 agent skills 移植成 **DeepSeek Harness (DSH)** 插件（Cordis bundles）。
+
+Popular open-source agent skills, ported as installable [DeepSeek Harness](https://www.npmjs.com/package/@deepseek-ai/dsh) (DSH) plugins.
+
+## 已收录 / Included
+
+| 插件 Plugin | 说明 | 上游 Upstream | 上游⭐ | License |
+|---|---|---|---|---|
+| `dsh-plugin-planning-with-files` | 文件式持久化规划：task_plan / progress / findings，长任务断点续跑 | [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | ~28.8k | MIT |
+| `dsh-plugin-humanizer` | 去掉 AI 腔改写：不改变原意，读起来像本人写的 | [blader/humanizer](https://github.com/blader/humanizer) | ~84.9k | MIT |
+| `dsh-plugin-hallmark` | 反 AI-slop 设计：让产出"设计过的"而非"AI 生成的" | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | ~73.1k | MIT |
+
+## 安装 / Install
+
+每个插件目录是独立 bundle。在 DSH 里：**Plugins → Add plugin → 选择本仓库对应插件目录**（链接安装，支持热更新），安装后技能即时出现在会话技能目录。
+
+Each plugin directory is a standalone bundle: `Plugins → Add plugin → select the plugin directory`. Skills appear in the session skill catalog immediately.
+
+## 移植流水线 / Porting Pipeline
+
+- 标准步骤与验收清单：[planning-with-files/PORTING_TEMPLATE.md](planning-with-files/PORTING_TEMPLATE.md)
+- 每个移植保留上游 LICENSE 与署名，README/UPSTREAM.md 记录来源 commit 与加工决策
+- 安全红线：无 LICENSE 上游只借鉴重写；宿主专有安装器/钩子不随包分发
+
+## 路线图 / Roadmap
+
+- [ ] 技能安装器插件（DSH skill installer：拉取→校验→安装→版本锁定）
+- [ ] 更多移植：mattpocock/skills、superpowers、marketing 等（见 issue 列表）
+
+## 许可 / License
+
+各插件目录保留上游 LICENSE 与署名；本仓库包装代码（bundle 元数据/icon/文档）为 MIT。
+
+Per-plugin licenses are preserved from upstream; the bundling code in this repo is MIT.

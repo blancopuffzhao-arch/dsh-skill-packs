@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Hallmark（网页设计技能）",
+    "description": "网页设计技能：让生成出来的页面看起来是“设计出来的”而非“AI 生成的”——带硬性反 AI 味规则底线（Floor）、发牌式主题（theme）与 sloplint 检查清扫。用于构建或设计新页面；除非点名 Hallmark，否则不用于既有设计。随包分发上游参考文档、主题库与运行时脚本。移植自 Nutlope/hallmark（MIT 协议）。",
+    "detail": "docs/DETAIL.md"
+  }
+}

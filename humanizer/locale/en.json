@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Humanizer",
+    "description": "A prose-editing skill: rewrites AI-sounding text so it reads like the person who wrote it, without changing the meaning. Covers AI tells such as not-X-but-Y contrasts, one-line closers, staged openers, forced triads, dash overuse, inflated claims, sales language, stock AI words, and decorative bold. Ported from blader/humanizer (MIT).",
+    "detail": "docs/DETAIL.md"
+  }
+}

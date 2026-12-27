@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Hallmark",
+    "description": "A web design skill that makes generated pages look designed, not generated: a hard floor of anti-slop rules, dealt themes, and a sloplint sweep. Use when building or designing something new; never on an existing design unless Hallmark is named. Ships the upstream references, theme library, and runtime scripts. Ported from Nutlope/hallmark (MIT).",
+    "detail": "docs/DETAIL.md"
+  }
+}

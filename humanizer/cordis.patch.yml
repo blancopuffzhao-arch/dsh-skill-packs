@@ -1,0 +1,5 @@
+# dsh-plugin-humanizer bundle patch.
+# Installed through Plugin Manager (plugin_manager install_bundle) from a local directory.
+- insert:
+    - id: humanizer-skill
+      name: dsh-plugin-humanizer

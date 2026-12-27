@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Planning with files",
+    "description": "A file-based planning skill: the agent keeps task_plan.md, findings.md, and progress.md on disk to plan multi-step work, resume long tasks, verify outcomes, and hand off. Ships the upstream scripts and templates. Ported from OthmanAdi/planning-with-files (MIT).",
+    "detail": "docs/DETAIL.md"
+  }
+}

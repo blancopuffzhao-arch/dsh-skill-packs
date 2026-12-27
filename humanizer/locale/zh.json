@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "人味润色（Humanizer）",
+    "description": "文字润色技能：把带 AI 腔的文字改写成像作者本人写的，且不改变原意。覆盖 not-X-but-Y 对比、单行收尾、铺垫式开头、强行三段式、破折号滥用、夸大表述、销售腔、AI 高频词、装饰性加粗等 AI 痕迹。移植自 blader/humanizer（MIT 协议）。",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,5 @@
+# dsh-plugin-hallmark bundle patch.
+# Installed through Plugin Manager (plugin_manager install_bundle) from a local directory.
+- insert:
+    - id: hallmark-skill
+      name: dsh-plugin-hallmark

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "文件式任务规划（Planning with Files）",
+    "description": "文件式规划技能：让智能体在磁盘上维护 task_plan.md、findings.md、progress.md 三个计划文件，用于多步骤任务的规划、长任务断点续跑、产出验证与交接；随包附带上游脚本与模板。移植自 OthmanAdi/planning-with-files（MIT 协议）。",
+    "detail": "docs/DETAIL.md"
+  }
+}
