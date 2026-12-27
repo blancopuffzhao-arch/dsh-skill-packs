@@ -17,6 +17,12 @@ Popular open-source agent skills, ported as installable [DeepSeek Harness](https
 | `dsh-plugin-mattpocock-skills` | 工程化研发 6 技能：tdd / code-review / pr / to-tickets / grilling / handoff | [mattpocock/skills](https://github.com/mattpocock/skills) | ~358k | MIT |
 | `dsh-plugin-superpowers` | 完整开发方法论 7 技能：brainstorming / writing-plans / executing-plans / TDD / code-review / verification / finishing | [obra/superpowers](https://github.com/obra/superpowers) | ~344k | MIT |
 
+## 在线演示 / Live demo
+
+[repurpose-tool](https://github.com/blancopuffzhao-arch/repurpose-tool)（content-repurposing 技能的付费 web 版）静态演示已上线，免费 3 篇、本地生成零成本：
+
+👉 **<https://blancopuffzhao-arch.github.io/repurpose-tool/>**
+
 ## 安装 / Install
 
 每个插件目录是独立 bundle。在 DSH 里：**Plugins → Add plugin → 选择本仓库对应插件目录**（链接安装，支持热更新），安装后技能即时出现在会话技能目录。
