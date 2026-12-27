@@ -142,3 +142,11 @@ user-invocable: true
 
 - web 版：**$19/月起，50 篇/月**（另有免费试用额度）
 - 免费插件：**单篇可用**，随时在 DSH 里用本技能改写
+
+## 购买（已开售）
+
+- Starter $19/月（50 篇）：https://havenquant.gumroad.com/l/repurpose-starter
+- Pro $39/月（不限）：https://havenquant.gumroad.com/l/repurpose-pro
+- LTD $79 买断：https://havenquant.gumroad.com/l/repurpose-ltd
+
+购买后 24 小时内邮件发放 license key，输入 web 版即可解锁对应额度。
