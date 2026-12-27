@@ -1,0 +1,5 @@
+# dsh-plugin-mattpocock-skills bundle patch.
+# Installed through Plugin Manager (plugin_manager install_bundle) from a local directory.
+- insert:
+    - id: mattpocock-skills-skill
+      name: dsh-plugin-mattpocock-skills

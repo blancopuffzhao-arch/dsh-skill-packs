@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Matt Pocock Skills",
+    "description": "A curated engineering and productivity skill set for DeepSeek Harness: TDD, two-axis code review, PR bodies, tracer-bullet ticket breakdown, grilling interviews, and session handoffs. Ported from mattpocock/skills (MIT).",
+    "detail": "docs/DETAIL.md"
+  }
+}

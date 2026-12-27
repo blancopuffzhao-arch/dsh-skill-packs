@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Matt Pocock 工程技能集",
+    "description": "面向 DeepSeek Harness 的精选工程与效率技能集：TDD、双轴代码评审、PR 正文规范、tracer-bullet 拆票、需求对齐式追问与会话交接六个技能，各附中文主文档（英文术语与代码块原样保留）。移植自 mattpocock/skills（MIT 协议）。",
+    "detail": "docs/DETAIL.md"
+  }
+}
