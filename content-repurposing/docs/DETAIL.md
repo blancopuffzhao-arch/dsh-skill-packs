@@ -24,7 +24,7 @@ A free skill that turns one long-form text into seven platform-native drafts —
 - 免费插件：单篇改写，适合在 DSH 里日常使用；
 - 付费 web 版：批量额度（**$19/月起，50 篇/月**，另有免费试用），SKILL.md 结尾的「高级批量功能」板块会引导用户前往。
 
-SKILL.md 中的 web 版地址为占位 URL `https://repurpose.example.com`，上线后替换。
+SKILL.md 中的 web 版地址已指向静态演示版 `https://blancopuffzhao-arch.github.io/repurpose-tool/`（GitHub Pages，mock 引擎本地生成、零成本）；Vercel 生产版（DeepSeek 真实生成 / URL 导入）上线后同步更新为生产域名。
 
 ## 限制 / Limitations
 

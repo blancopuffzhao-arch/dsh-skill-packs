@@ -138,7 +138,7 @@ user-invocable: true
 
 本技能适合单篇改写，免费、在本会话内完成。需要批量额度与独立 web 界面时，用付费 web 版：
 
-**https://repurpose.example.com**（占位地址，上线后替换）
+**https://blancopuffzhao-arch.github.io/repurpose-tool/**（GitHub Pages 静态演示版；Vercel 生产域名上线后同步更新）
 
 - web 版：**$19/月起，50 篇/月**（另有免费试用额度）
 - 免费插件：**单篇可用**，随时在 DSH 里用本技能改写

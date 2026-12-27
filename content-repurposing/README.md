@@ -21,11 +21,12 @@
 - **付费 web 版**（`products/repurpose`）：$19/月起、50 篇/月（另有免费试用与更高档位）。SKILL.md 结尾「高级批量功能」板块与插件详情页都会引导用户前往；
 - 漏斗衔接：七平台规则与 web 版引擎完全一致，插件产出的草稿与 web 版风格统一，用户量大后自然升级到 web 版批量处理。
 
-SKILL.md 中的 web 版地址为占位 URL `https://repurpose.example.com`，**上线后替换**为真实域名。
+SKILL.md 中的 web 版地址已替换为静态演示版 `https://blancopuffzhao-arch.github.io/repurpose-tool/`（GitHub Pages）；Vercel 生产版域名上线后同步更新。
 
 ## 路线图 / Roadmap
 
-- [ ] 上线后替换占位 URL `https://repurpose.example.com`；
+- [x] 占位 URL `https://repurpose.example.com` 已替换为静态演示版 `https://blancopuffzhao-arch.github.io/repurpose-tool/`（GitHub Pages）；
+- [ ] Vercel 生产版域名上线后，将 SKILL.md / DETAIL.md 中的演示版 URL 替换为生产域名；
 - [ ] 新增 **Telegram 模板**（第 6 个平台）到 SKILL.md 规则表，并与 web 版引擎同步；
 - [ ] 按 web 版引擎更新同步规则表（若 prompts.ts 规则调整）。
 
