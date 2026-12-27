@@ -12,6 +12,7 @@ Popular open-source agent skills, ported as installable [DeepSeek Harness](https
 | `dsh-plugin-humanizer` | 去掉 AI 腔改写：不改变原意，读起来像本人写的 | [blader/humanizer](https://github.com/blader/humanizer) | ~84.9k | MIT |
 | `dsh-plugin-hallmark` | 反 AI-slop 设计：让产出"设计过的"而非"AI 生成的" | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | ~73.1k | MIT |
 | `dsh-plugin-content-repurposing` | 长文 → 5 平台贴文改写（LinkedIn/X/小红书/微博/newsletter）+ 去 AI 腔自查 | 原创（与开源 web 版 [repurpose-tool](https://github.com/blancopuffzhao-arch/repurpose-tool) 联动，批量走 web 版） | — | MIT |
+| `dsh-plugin-skill-installer` | 技能安装器：从 GitHub 拉取 → frontmatter 校验 → 安全审查 → 安装 → 版本锁定；支持 list/update/remove | 原创（本生态水龙头位） | — | MIT |
 
 ## 安装 / Install
 
@@ -27,8 +28,9 @@ Each plugin directory is a standalone bundle: `Plugins → Add plugin → select
 
 ## 路线图 / Roadmap
 
-- [ ] 技能安装器插件（DSH skill installer：拉取→校验→安装→版本锁定）
-- [ ] 更多移植：mattpocock/skills、superpowers、marketing 等（见 issue 列表）
+- [x] 技能安装器插件（dsh-plugin-skill-installer：拉取→校验→审查→安装→版本锁定）
+- [ ] 更多移植：mattpocock/skills、superpowers、marketing 等
+- [ ] Pro 技能签名校验与分发（付费生态，远期）
 
 ## 许可 / License
 

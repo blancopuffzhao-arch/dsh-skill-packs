@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Skill installer",
+    "description": "Installs agent skills from GitHub repositories into your DeepSeek Harness skills directory. The agent can run skill_install, skill_list, skill_update, and skill_remove: each install resolves the repo to a commit, validates SKILL.md frontmatter, runs a security review that blocks credential exfiltration and remote-code-download scripts, and records a version-locking skills-lock.json so updates and removals touch only tracked files. Mutating operations ask for approval; use dry_run to preview. Network access and the skills directory are the only external touch points.",
+    "detail": "docs/DETAIL.md"
+  }
+}

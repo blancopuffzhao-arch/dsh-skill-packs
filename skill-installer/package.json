@@ -1,0 +1,42 @@
+{
+  "name": "dsh-plugin-skill-installer",
+  "version": "0.1.0",
+  "description": "Skill installer for DeepSeek Harness: install, list, update, and remove agent skills from GitHub repositories with frontmatter validation, security review, and a version-locking lock file. The distribution faucet for the dsh-skill-packs ecosystem.",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "tools",
+    "test",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.3"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT",
+  "keywords": [
+    "dsh-plugin",
+    "dsh-skill",
+    "deepseek-harness",
+    "skill-installer",
+    "skill-marketplace",
+    "agent-skills"
+  ],
+  "author": "dsh-skill-packs maintainers"
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <!-- Skill installer: a download arrow lands on a stack of skill cards inside a review shield. -->
+  <path d="M18 3.2 L26.6 6.3 L26.6 14.8 C26.6 22.9 23 27.7 18 31.6 C13 27.7 9.4 22.9 9.4 14.8 L9.4 6.3 Z" fill="#4557C4"/>
+  <rect x="13.4" y="13" width="9.2" height="4.6" rx="1.1" fill="#9FB0F0"/>
+  <rect x="13.4" y="18.1" width="9.2" height="4.6" rx="1.1" fill="#FFFFFF"/>
+  <path d="M15.4 20.3 H20.6 M15.4 21.7 H19.1" stroke="#4557C4" stroke-width="0.95" stroke-linecap="round"/>
+  <rect x="17.25" y="5.2" width="1.5" height="4.4" rx="0.75" fill="#FFFFFF"/>
+  <path d="M14.6 9.8 L21.4 9.8 L18 12.8 Z" fill="#FFFFFF"/>
+</svg>

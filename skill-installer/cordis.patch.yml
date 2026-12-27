@@ -1,0 +1,5 @@
+# dsh-plugin-skill-installer bundle patch.
+# Installed through Plugin Manager (plugin_manager install_bundle) from a local directory.
+- insert:
+    - id: skill-installer
+      name: dsh-plugin-skill-installer

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "技能安装器（Skill installer）",
+    "description": "把 GitHub 仓库中的智能体技能安装到 DeepSeek Harness 的技能目录。智能体可用 skill_install、skill_list、skill_update、skill_remove 四个工具：安装时先把仓库锁定到具体 commit，校验 SKILL.md frontmatter（kebab-case 名称、字段白名单），再做安全审查（拦截读取凭据、向 ~/.claude/~/.codex 等宿主配置目录写入、下载并执行远程代码的脚本），并把版本锁与文件清单写入 skills-lock.json，更新与卸载只触碰锁内记录的文件。写操作会经过审批守卫，可用 dry_run 先预览。仅访问 GitHub API 与技能目录，不引入任何第三方依赖。",
+    "detail": "docs/DETAIL.md"
+  }
+}
