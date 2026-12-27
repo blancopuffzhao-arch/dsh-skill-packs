@@ -14,6 +14,7 @@ Popular open-source agent skills, ported as installable [DeepSeek Harness](https
 | `dsh-plugin-content-repurposing` | 长文 → 7 平台贴文改写（LinkedIn/X/小红书/微博/newsletter/Telegram/公众号）+ 去 AI 腔自查 | 原创（与开源 web 版 [repurpose-tool](https://github.com/blancopuffzhao-arch/repurpose-tool) 联动，批量走 web 版） | — | MIT |
 | `dsh-plugin-skill-installer` | 技能安装器：从 GitHub 拉取 → frontmatter 校验 → 安全审查 → 安装 → 版本锁定；支持 list/update/remove | 原创（本生态水龙头位） | — | MIT |
 | `dsh-plugin-marketingskills` | 变现营销 6 技能：pricing / cro / copywriting / seo-audit / content-strategy / marketing-loops | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | ~68.8k | MIT |
+| `dsh-plugin-mattpocock-skills` | 工程化研发 6 技能：tdd / code-review / pr / to-tickets / grilling / handoff | [mattpocock/skills](https://github.com/mattpocock/skills) | ~358k | MIT |
 
 ## 安装 / Install
 
