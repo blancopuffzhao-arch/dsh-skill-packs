@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "营销技能集（Marketing Skills）",
+    "description": "面向 DeepSeek Harness 的精选营销技能集：CRO 转化率优化、转化文案、SEO 审计、内容策略、定价策略与营销循环六个技能，各附英文参考库（cro 另有界面词数统计脚本）。移植自 coreyhaines31/marketingskills（MIT 协议）。",
+    "detail": "docs/DETAIL.md"
+  }
+}

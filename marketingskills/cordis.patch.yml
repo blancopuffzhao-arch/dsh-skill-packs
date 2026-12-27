@@ -1,0 +1,5 @@
+# dsh-plugin-marketingskills bundle patch.
+# Installed through Plugin Manager (plugin_manager install_bundle) from a local directory.
+- insert:
+    - id: marketingskills-skill
+      name: dsh-plugin-marketingskills
