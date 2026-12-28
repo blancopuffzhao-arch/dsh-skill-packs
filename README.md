@@ -55,4 +55,4 @@ Per-plugin licenses are preserved from upstream; the bundling code in this repo 
 - X：[@HavenQuant](https://x.com/HavenQuant)（创始人，AI 工具与交易双线公开跑）
 - 在线演示：[repurpose-tool 静态版](https://blancopuffzhao-arch.github.io/repurpose-tool/)（免费 3 篇，零配置）
 - 国内购买：SkillPay 货架「[老赵的 AI 自赚技能铺](https://skillpay.alipay.com/public/laozhao-skills)」（提示词包 ¥29 买断 + 实操手册 ¥19/月订阅）
-- TG 频道：筹备中
+- TG 频道：https://t.me/+X4n_QyWwuUJiMzA1
