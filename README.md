@@ -20,6 +20,7 @@ Popular open-source agent skills, ported as installable [DeepSeek Harness](https
 | `dsh-plugin-superpowers` | 完整开发方法论 7 技能：brainstorming / writing-plans / executing-plans / TDD / code-review / verification / finishing | [obra/superpowers](https://github.com/obra/superpowers) | ~344k | MIT |
 | `dsh-plugin-ui-ux-pro-max` | UI/UX 设计智能：80 风格 / 194 配色 / 74 字体 / 141 UX 准则 / 23 技术栈（本地可检索） | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | ~174k | MIT |
 | `dsh-plugin-khazix-skills` | 卡兹克技能集 7 技能：agent-cast 多模型协作 / aihot AI 资讯 / hv-analysis 横纵深度研究 / khazix-writer 公众号长文 / leader 目标任务书 / neat-freak 知识收尾 / storage-analyzer 存储分析 | [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) | ~25k | MIT |
+| `dsh-plugin-x-ops` | X (Twitter) 运营四步日循环（计划→发布→互动→复盘），合规第一（不买粉/不刷量/不伪装）；与改写、发布规范、选题技能联动 | 原创（Heanexus AI 工具线） | — | MIT |
 
 ## 在线演示 / Live demo
 
