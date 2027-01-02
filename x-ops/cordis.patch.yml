@@ -1,0 +1,5 @@
+# dsh-plugin-x-ops bundle patch.
+# Installed through Plugin Manager (plugin_manager install_bundle) from a local directory.
+- insert:
+    - id: x-ops-skill
+      name: dsh-plugin-x-ops
