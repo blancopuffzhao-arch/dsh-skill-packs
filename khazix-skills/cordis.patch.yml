@@ -1,0 +1,5 @@
+# dsh-plugin-khazix-skills bundle patch.
+# Installed through Plugin Manager (plugin_manager install_bundle) from a local directory.
+- insert:
+    - id: khazix-skills-skill
+      name: dsh-plugin-khazix-skills

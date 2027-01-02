@@ -19,6 +19,7 @@ Popular open-source agent skills, ported as installable [DeepSeek Harness](https
 | `dsh-plugin-mattpocock-skills` | 工程化研发 6 技能：tdd / code-review / pr / to-tickets / grilling / handoff | [mattpocock/skills](https://github.com/mattpocock/skills) | ~358k | MIT |
 | `dsh-plugin-superpowers` | 完整开发方法论 7 技能：brainstorming / writing-plans / executing-plans / TDD / code-review / verification / finishing | [obra/superpowers](https://github.com/obra/superpowers) | ~344k | MIT |
 | `dsh-plugin-ui-ux-pro-max` | UI/UX 设计智能：80 风格 / 194 配色 / 74 字体 / 141 UX 准则 / 23 技术栈（本地可检索） | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | ~174k | MIT |
+| `dsh-plugin-khazix-skills` | 卡兹克技能集 7 技能：agent-cast 多模型协作 / aihot AI 资讯 / hv-analysis 横纵深度研究 / khazix-writer 公众号长文 / leader 目标任务书 / neat-freak 知识收尾 / storage-analyzer 存储分析 | [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) | ~25k | MIT |
 
 ## 在线演示 / Live demo
 

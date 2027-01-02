@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Khazix Skills",
+    "description": "Seven skills ported from KKKKhazix/khazix-skills (MIT, ~25k stars) by Khazix (数字生命卡兹克): agent-cast multi-model orchestration, aihot AI news lookup, hv-analysis horizontal-vertical deep research, khazix-writer WeChat long-form writing, leader agent goal briefs, neat-freak knowledge sync, and storage-analyzer read-only disk analysis with an interactive cleanup report.",
+    "detail": "docs/DETAIL.md"
+  }
+}

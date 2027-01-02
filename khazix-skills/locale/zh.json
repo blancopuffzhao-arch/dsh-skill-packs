@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "卡兹克技能集",
+    "description": "移植自 KKKKhazix/khazix-skills（MIT，约 25k 星，作者数字生命卡兹克）的 7 个技能：agent-cast 多模型协作、aihot AI 资讯查询、hv-analysis 横纵分析法深度研究、khazix-writer 公众号长文写作、leader 目标任务书、neat-freak 知识收尾、storage-analyzer 只读存储分析（交互式清理报告）。",
+    "detail": "docs/DETAIL.md"
+  }
+}
